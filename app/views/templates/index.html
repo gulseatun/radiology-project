@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CT Radyoloji Rapor Uretici</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>CT Radyoloji Rapor Uretici</h1>
+            <p>BT taramasi yukleyin, Turkce radyoloji raporu alin</p>
+        </header>
+
+        <!-- Upload Card -->
+        <div class="upload-card">
+            <div class="drop-zone" id="dropZone">
+                <div class="icon">+</div>
+                <p>Dosyayi surukleyip birakin veya tiklayarak secin</p>
+                <p style="font-size: 0.8rem; margin-top: 4px; color: var(--text-dim);">.nii.gz veya .npz dosyasi</p>
+                <div class="filename" id="filename" style="display: none;"></div>
+            </div>
+            <input type="file" class="file-input" id="fileInput" accept=".nii.gz,.npz">
+            <button class="btn btn-primary" id="generateBtn" disabled>Rapor Uret</button>
+        </div>
+
+        <!-- Stage Indicators -->
+        <div class="stages" id="stages" style="display: none;"></div>
+
+        <!-- Result Card -->
+        <div class="result-card" id="resultCard">
+            <div class="result-header">
+                <h3 id="resultFilename"></h3>
+                <span class="result-meta" id="resultMeta"></span>
+            </div>
+            <div class="result-body">
+                <pre class="report-text" id="reportText"></pre>
+            </div>
+        </div>
+
+        <!-- History -->
+        <div class="history-section">
+            <h2>Gecmis Raporlar</h2>
+            <div id="historyList"></div>
+        </div>
+
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

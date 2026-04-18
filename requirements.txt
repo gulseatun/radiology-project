@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+nibabel
+numpy
+opencv-python
+Pillow
+openpyxl
